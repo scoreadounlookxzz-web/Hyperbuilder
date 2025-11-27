@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HyperBuilder – Crea tu web en minutos</title>
+  <meta name="description" content="HyperBuilder: editor avanzado, IA integrada y despliegue inmediato. Crea páginas web en minutos." />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="hb-hero" role="banner" aria-label="Hero principal">
+    <div class="hb-hero-inner hb-container">
+      <div class="hb-logo" aria-hidden="false">
+        <!-- Inline SVG logo fallback -->
+        <!--?xml version="1.0" encoding="UTF-8"?-->
+        <svg width="220" height="66" viewBox="0 0 220 66" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HyperBuilder logo">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0" stop-color="#66f"/>
+              <stop offset="1" stop-color="#00f0ff"/>
+            </linearGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="4.5" result="coloredBlur"/>
+              <feMerge>
+                <feMergeNode in="coloredBlur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <rect width="220" height="66" rx="12" fill="#03030a"/>
+          <g filter="url(#glow)">
+            <text x="18" y="42" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial" font-weight="700" font-size="28" fill="url(#g1)">Hyper</text>
+            <text x="120" y="42" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial" font-weight="700" font-size="28" fill="#00f0ff">Builder</text>
+          </g>
+        </svg>
+      </div>
+
+      <h1 class="hb-title">HyperBuilder – Crea tu web en minutos</h1>
+      <p class="hb-subtitle">Editor avanzado, IA integrada y despliegue inmediato.</p>
+
+      <div class="hb-cta-wrap">
+        <a class="hb-cta" id="hb-cta-start" href="#plans" aria-label="Comenzar ahora" data-action="start">Comenzar ahora</a>
+        <a class="hb-cta-secondary" href="#features" aria-label="Ver características">Ver características</a>
+      </div>
+    </div>
+    <div class="hb-hero-bg" aria-hidden="true"></div>
+  </header>
+
+  <main id="main" class="hb-container" role="main">
+    <section id="about" class="hb-about section">
+      <div class="hb-why cols-3">
+        <article class="hb-why-col">
+          <div class="hb-icon" aria-hidden="true">
+            <svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="30" fill="rgba(0,240,255,0.06)"/><path d="M16 36 L28 24 L48 44" stroke="url(#g1)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </div>
+          <h3>Rápido</h3>
+          <p>Despliega páginas funcionales en minutos con plantillas y el editor visual.</p>
+        </article>
+
+        <article class="hb-why-col">
+          <div class="hb-icon" aria-hidden="true">
+            <svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="48" height="48" rx="8" fill="rgba(58,123,255,0.06)"/><path d="M20 34 L32 22 L44 34" stroke="url(#g1)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </div>
+          <h3>Automático</h3>
+          <p>Generación asistida por IA y bloques inteligentes que optimizan tu layout.</p>
+        </article>
+
+        <article class="hb-why-col">
+          <div class="hb-icon" aria-hidden="true">
+            <svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="28" fill="rgba(0,240,255,0.04)"/><path d="M20 44 L44 44 L32 20 Z" fill="url(#g1)"/></svg>
+          </div>
+          <h3>Profesional</h3>
+          <p>Plantillas modernas y herramientas para equipos que buscan calidad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" class="hb-features section">
+      <h2>Características</h2>
+      <ul class="hb-feature-list">
+        <li><strong>Editor visual en tiempo real:</strong> WYSIWYG con edición colaborativa y versiones.</li>
+        <li><strong>Plantillas profesionales:</strong> Bibliotecas de templates responsivos y accesibles.</li>
+        <li><strong>Generador por IA:</strong> Copia, layouts y bloques creados automáticamente.</li>
+        <li><strong>Exportación en ZIP:</strong> Descarga tu proyecto completo con un clic (endpoint /api/export-zip).</li>
+        <li><strong>Seguridad:</strong> Usuarios registrados, JWT y SSO para planes Enterprise.</li>
+      </ul>
+    </section>
+
+    <section id="plans" class="hb-plans section">
+      <h2>Planes</h2>
+      <div class="hb-plan-cols">
+        <article class="card plan-free">
+          <h3>Free</h3>
+          <p class="price">Gratis</p>
+          <ul>
+            <li>Editor básico</li>
+            <li>1 proyecto</li>
+            <li>Exportación manual</li>
+          </ul>
+          <a class="hb-buy" data-plan="free" href="#buy">Obtener</a>
+        </article>
+
+        <article class="card plan-pro">
+          <h3>Pro</h3>
+          <p class="price">€12 / mes</p>
+          <ul>
+            <li>Editor avanzado</li>
+            <li>Proyectos ilimitados</li>
+            <li>Exportación ZIP</li>
+            <li>Soporte prioritario</li>
+          </ul>
+          <a class="hb-buy" data-plan="pro" href="#buy">Comprar</a>
+        </article>
+
+        <article class="card plan-enterprise">
+          <h3>Enterprise</h3>
+          <p class="price">Contacte</p>
+          <ul>
+            <li>SSO / SAML</li>
+            <li>Soporte dedicado</li>
+            <li>Despliegue privado</li>
+            <li>Acuerdos SLA</li>
+          </ul>
+          <a class="hb-buy" data-plan="enterprise" href="mailto:sales@hyperbuilder.example">Contactar</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="testimonials" class="hb-testimonials section">
+      <h2>Testimonios</h2>
+      <div class="hb-test-cols">
+        <blockquote>"HyperBuilder aceleró nuestro lanzamiento: diseño impecable en horas." <cite>— Ana Martínez, CTO</cite></blockquote>
+        <blockquote>"La IA genera propuestas que usamos tal cual — ahorramos semanas." <cite>— Carlos Ruiz, Product Lead</cite></blockquote>
+        <blockquote>"Exportar y entregar a clientes nunca fue tan simple." <cite>— Marta López, Freelancer</cite></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="hb-footer" role="contentinfo">
+    <div class="hb-container hb-footer-inner">
+      <div class="hb-footer-left">
+        <img src="/assets/logo.svg" alt="HyperBuilder" width="160" />
+        <p class="muted small">© HyperBuilder <span id="hb-year"></span>. Todos los derechos reservados.</p>
+      </div>
+      <nav aria-label="Redes sociales">
+        <ul class="hb-socials">
+          <li><a href="#" aria-label="Twitter">Twitter</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="#" aria-label="GitHub">GitHub</a></li>
+        </ul>
+      </nav>
+      <p class="hb-support">Soporte: <a href="mailto:support@hyperbuilder.example">support@hyperbuilder.example</a></p>
+    </div>
+  </footer>
+
+  <div class="hb-audio-control" aria-hidden="false">
+    <button id="hb-audio-toggle" aria-pressed="false" aria-label="Reproducir música de fondo">▶︎ Música</button>
+    <audio id="hb-bg-audio" loop preload="none">
+      <source src="/assets/ambient-loop.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

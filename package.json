@@ -1,0 +1,9 @@
+{
+  "name": "hyperbuilder-static",
+  "version": "1.0.0",
+  "description": "HyperBuilder static site (Vercel-ready)",
+  "scripts": {
+    "start": "npx serve . -s -l 3000"
+  },
+  "devDependencies": {}
+}
